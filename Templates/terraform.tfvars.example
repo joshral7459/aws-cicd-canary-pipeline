@@ -1,0 +1,20 @@
+# Sample Terraform Variables
+# Copy this file to terraform.tfvars and update with your values
+
+# AWS Region where resources will be created
+aws_region = "us-east-1"
+
+# Project name - must begin with a letter and contain only alphanumeric characters and hyphens
+project_name = "my-canary-project"
+
+# Environment tag value
+environment = "DEV"
+
+# Assets bucket name (optional, for CI/CD pipeline assets)
+my_assets_bucket_name = "my-assets-bucket"
+
+# Assets bucket prefix (optional)
+my_assets_bucket_prefix = "assets"
+
+# Template bucket (kept for reference from CloudFormation, not used in Terraform)
+template_bucket = "my-template-bucket"
